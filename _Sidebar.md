@@ -11,3 +11,4 @@
 - [AngularJS Scopes: The Bridge Between Logic and UI](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-Scopes:-The-Bridge-Between-Logic-and-UI)
 - [AngularJS Filters: Making Your Data Shin](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-Filters:-Making-Your-Data-Shin)
 - [AngularJS Services: Sharing Power Across the App](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-Services:-Sharing-Power-Across-the-App)
+- [AngularJS \$http: Connecting Your App to the Real World](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-%5C$http:-Connecting-Your-App-to-the-Real-World)
