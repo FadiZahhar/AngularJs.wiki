@@ -5,3 +5,4 @@
 - [AngularJS Expressions: Bringing HTML to Life](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-Expressions:-Bringing-HTML-to-Life)
 - [AngularJS Modules: Organizing the App as the Team Grows](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-Modules:-Organizing-the-App-as-the-Team-Grows)
 - [AngularJS Directives: Giving HTML Superpowers](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-Directives:-Giving-HTML-Superpowers)
+- [AngularJS Models: Real-Time Forms with ng-model](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-Models:-Real%E2%80%90Time-Forms-with-ng%E2%80%90model)
