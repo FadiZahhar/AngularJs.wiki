@@ -10,3 +10,4 @@
 - [AngularJS Controllers: The Brains Behind the App](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-Controllers:-The-Brains-Behind-the-App)
 - [AngularJS Scopes: The Bridge Between Logic and UI](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-Scopes:-The-Bridge-Between-Logic-and-UI)
 - [AngularJS Filters: Making Your Data Shin](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-Filters:-Making-Your-Data-Shin)
+- [AngularJS Services: Sharing Power Across the App](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-Services:-Sharing-Power-Across-the-App)
