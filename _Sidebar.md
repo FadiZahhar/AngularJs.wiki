@@ -8,3 +8,4 @@
 - [AngularJS Models: Real-Time Forms with ng-model](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-Models:-Real%E2%80%90Time-Forms-with-ng%E2%80%90model)
 - [AngularJS Data Binding: Keeping Everything in Sync](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-Data-Binding:-Keeping-Everything-in-Sync)
 - [AngularJS Controllers: The Brains Behind the App](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-Controllers:-The-Brains-Behind-the-App)
+- [AngularJS Scopes: The Bridge Between Logic and UI](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-Scopes:-The-Bridge-Between-Logic-and-UI)
