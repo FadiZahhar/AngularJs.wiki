@@ -23,3 +23,4 @@
 - [AngularJS API: Built-in Power for Your App](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-API:-Built%E2%80%90in-Power-for-Your-App)
 - [AngularJS + W3.CSS: Modern UI, Zero Fuss](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS---W3.CSS:-Modern-UI,-Zero-Fuss)
 - [AngularJS Includes: Reusing HTML Like a Pro](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-Includes:-Reusing-HTML-Like-a-Pro)
+- [AngularJS Animations: Making the App Feel Alive](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-Animations:-Making-the-App-Feel-Alive)
