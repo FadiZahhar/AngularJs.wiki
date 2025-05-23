@@ -3,3 +3,4 @@
 - [A Real Team’s First Project](https://github.com/FadiZahhar/AngularJs/wiki/A-Real-Team%E2%80%99s-First-Project)
 - [AngularJS: The First Steps at StartApp](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS:-The-First-Steps-at-StartApp)
 - [AngularJS Expressions: Bringing HTML to Life](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-Expressions:-Bringing-HTML-to-Life)
+- [AngularJS Modules: Organizing the App as the Team Grows](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-Modules:-Organizing-the-App-as-the-Team-Grows)
