@@ -1,3 +1,4 @@
+## Welcome to the AngularJS Adventure
 ### **A Real-World Story of Building Awesome Apps—Step by Step**
 
 ---
