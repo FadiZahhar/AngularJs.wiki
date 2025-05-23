@@ -16,3 +16,4 @@
 - [AngularJS Select: Dynamic Dropdowns Made Easy](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-Select:-Dynamic-Dropdowns-Made-Easy)
 - [AngularJS and SQL: Bringing Real Data Into Your App](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-and-SQL:-Bringing-Real-Data-Into-Your-App)
 - [AngularJS and the HTML DOM: Modern Interactions Made Easy](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-and-the-HTML-DOM:-Modern-Interactions-Made-Easy)
+- [AngularJS and the HTML DOM: Effortless Interactivity](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-and-the-HTML-DOM:-Effortless-Interactivity)
