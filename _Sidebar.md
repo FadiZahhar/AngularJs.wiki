@@ -4,3 +4,4 @@
 - [AngularJS: The First Steps at StartApp](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS:-The-First-Steps-at-StartApp)
 - [AngularJS Expressions: Bringing HTML to Life](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-Expressions:-Bringing-HTML-to-Life)
 - [AngularJS Modules: Organizing the App as the Team Grows](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-Modules:-Organizing-the-App-as-the-Team-Grows)
+- [AngularJS Directives: Giving HTML Superpowers](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-Directives:-Giving-HTML-Superpowers)
