@@ -18,3 +18,4 @@
 - [AngularJS and the HTML DOM: Modern Interactions Made Easy](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-and-the-HTML-DOM:-Modern-Interactions-Made-Easy)
 - [AngularJS and the HTML DOM: Effortless Interactivity](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-and-the-HTML-DOM:-Effortless-Interactivity)
 - [AngularJS Events: Interactive Apps Without the Hassle](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-Events:-Interactive-Apps-Without-the-Hassle)
+- AngularJS Forms: Smarter User Input, Instantly(https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-Forms:-Smarter-User-Input,-Instantly)
