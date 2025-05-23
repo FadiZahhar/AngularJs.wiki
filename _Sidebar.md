@@ -9,3 +9,4 @@
 - [AngularJS Data Binding: Keeping Everything in Sync](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-Data-Binding:-Keeping-Everything-in-Sync)
 - [AngularJS Controllers: The Brains Behind the App](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-Controllers:-The-Brains-Behind-the-App)
 - [AngularJS Scopes: The Bridge Between Logic and UI](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-Scopes:-The-Bridge-Between-Logic-and-UI)
+- [AngularJS Filters: Making Your Data Shin](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-Filters:-Making-Your-Data-Shin)
