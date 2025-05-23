@@ -13,3 +13,4 @@
 - [AngularJS Services: Sharing Power Across the App](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-Services:-Sharing-Power-Across-the-App)
 - [AngularJS \$http: Connecting Your App to the Real World](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-%5C$http:-Connecting-Your-App-to-the-Real-World)
 - [AngularJS Tables: Making Data Look Good](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-Tables:-Making-Data-Look-Good)
+- [AngularJS Select: Dynamic Dropdowns Made Easy](https://github.com/FadiZahhar/AngularJs/wiki/AngularJS-Select:-Dynamic-Dropdowns-Made-Easy)
